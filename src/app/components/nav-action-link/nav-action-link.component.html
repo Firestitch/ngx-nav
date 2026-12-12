@@ -1,0 +1,50 @@
+<ng-container [ngSwitch]="action.type">
+  <a
+      mat-button
+      *ngSwitchCase="NavActionType.basic"
+      [routerLink]="[action.url]"
+      (click)="action.click($event)"
+      [ngClass]="action.classArray">
+    <ng-template [ngTemplateOutlet]="content"></ng-template>
+  </a>
+  <a
+      mat-raised-button
+      *ngSwitchCase="NavActionType.raised"
+      [routerLink]="[action.url]"
+      (click)="action.click($event)"
+      [ngClass]="action.classArray">
+    <ng-template [ngTemplateOutlet]="content"></ng-template>
+  </a>
+  <a
+      mat-stroked-button
+      *ngSwitchCase="NavActionType.stroked"
+      [routerLink]="[action.url]"
+      (click)="action.click($event)"
+      [ngClass]="action.classArray">
+    <ng-template [ngTemplateOutlet]="content"></ng-template>
+  </a>
+  <a
+      mat-icon-button
+      *ngSwitchCase="NavActionType.icon"
+      [routerLink]="[action.url]"
+      (click)="action.click($event)"
+      [ngClass]="action.classArray">
+    <ng-template [ngTemplateOutlet]="content"></ng-template>
+  </a>
+  <a
+      mat-fab
+      *ngSwitchCase="NavActionType.fab"
+      [routerLink]="[action.url]"
+      (click)="action.click($event)"
+      [ngClass]="action.classArray">
+    <ng-template [ngTemplateOutlet]="content"></ng-template>
+  </a>
+  <a
+      mat-mini-fab
+      *ngSwitchCase="NavActionType.miniFab"
+      [routerLink]="[action.url]"
+      (click)="action.click($event)"
+      [ngClass]="action.classArray">
+    <ng-template [ngTemplateOutlet]="content"></ng-template>
+  </a>
+</ng-container>

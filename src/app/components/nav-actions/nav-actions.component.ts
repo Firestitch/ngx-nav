@@ -1,14 +1,14 @@
 import { NgClass, NgFor, NgIf, NgSwitch, NgSwitchCase, NgTemplateOutlet } from '@angular/common';
 import { ChangeDetectionStrategy, Component, HostBinding, Input } from '@angular/core';
-import { RouterLink } from '@angular/router';
 
-import { MatAnchor, MatButton, MatFabAnchor, MatFabButton, MatIconAnchor, MatIconButton, MatMiniFabAnchor, MatMiniFabButton } from '@angular/material/button';
+import { MatButton, MatFabButton, MatIconButton, MatMiniFabButton } from '@angular/material/button';
 import { MatIcon } from '@angular/material/icon';
 
 import { takeUntil } from 'rxjs/operators';
 
 import { NavActionType } from '../../models/nav-action.model';
 import { FsNavUpdateTarget } from '../../services/fs-nav-updates.service';
+import { FsNavActionLinkComponent } from '../nav-action-link/nav-action-link.component';
 import { FsNavBaseComponent } from '../nav-base/nav-base.component';
 
 
@@ -26,15 +26,11 @@ import { FsNavBaseComponent } from '../nav-base/nav-base.component';
     MatButton,
     NgClass,
     NgTemplateOutlet,
-    MatAnchor,
-    RouterLink,
     MatIconButton,
-    MatIconAnchor,
     MatFabButton,
-    MatFabAnchor,
     MatMiniFabButton,
-    MatMiniFabAnchor,
     MatIcon,
+    FsNavActionLinkComponent,
   ],
 })
 export class FsNavActionsComponent extends FsNavBaseComponent {
